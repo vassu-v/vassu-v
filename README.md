@@ -8,7 +8,7 @@
 
 <br clear="left" />
 
-I build things that solve problems I've actually run into: a LiFi-based disaster-resilient communication network, an AI civic-tech assistant for Indian government schemes, a self-hosted way for people to support indie builders. Pinned repos below have the details. More on how I think about building: [why I build](https://shoryavardhaan.vercel.app/blog/why-i-build).
+I build things that solve problems I've actually run into: a LiFi-based disaster-resilient communication network, an AI civic-tech assistant for Indian government schemes, a self-hosted way for people to support indie builders. Pinned repos below have the details. More on how I think about building: [why I build](https://shoryavardhaan.com/blog/why-i-build).
 
 Open to collaborating on AI applications, civic-tech, and disaster-response software — reach out if you're working on something similar.
 
@@ -33,13 +33,13 @@ Works primarily in Python, C, and JavaScript/Node.js.
 
 ### Elsewhere
 
-Full project write-ups and case studies live on my [portfolio](https://shoryavardhaan.vercel.app). Published research on grounded/embodied planning is indexed on [ORCID](https://orcid.org/0009-0009-1370-5230). I'm also on [LinkedIn](https://www.linkedin.com/in/shoryavardhaan/), or reach me directly at [shoryavardhaans2@gmail.com](mailto:shoryavardhaans2@gmail.com).
+Full project write-ups and case studies live on my [portfolio](https://shoryavardhaan.com). Published research on grounded/embodied planning is indexed on [ORCID](https://orcid.org/0009-0009-1370-5230). I'm also on [LinkedIn](https://www.linkedin.com/in/shoryavardhaan/), or reach me directly at [hello@shoryavardhaan.com](mailto:hello@shoryavardhaan.com).
 
 <p align="center">
-  <a href="https://shoryavardhaan.vercel.app"><img src="https://img.shields.io/badge/Portfolio-090909?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://shoryavardhaan.com"><img src="https://img.shields.io/badge/Portfolio-090909?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/shoryavardhaan/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://orcid.org/0009-0009-1370-5230"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" /></a>
-  <a href="mailto:shoryavardhaans2@gmail.com"><img src="https://img.shields.io/badge/Email-090909?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:hello@shoryavardhaan.com"><img src="https://img.shields.io/badge/Email-090909?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 <p align="center">
