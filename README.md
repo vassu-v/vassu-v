@@ -8,7 +8,7 @@
 
 <br clear="left" />
 
-I build things that solve problems I've actually run into: a LiFi-based disaster-resilient communication network, an AI civic-tech assistant for Indian government schemes, a self-hosted way for people to support indie builders. Pinned repos below have the details. More on how I think about building: [why I build](https://shoryavardhaan.com/blog/why-i-build).
+I build things that solve problems I've actually run into: a LiFi-based disaster-resilient communication network, an AI assistant that groups citizen complaints and tracks the promises elected representatives make, a self-hosted way for people to support indie builders. Pinned repos below have the details. More on how I think about building: [why I build](https://shoryavardhaan.com/blog/why-i-build).
 
 Open to collaborating on AI applications, civic-tech, and disaster-response software — reach out if you're working on something similar.
 
